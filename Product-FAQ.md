@@ -19,7 +19,9 @@ A: Are you using Firefox? Currently NB requires Firefox (although we're hoping o
 Q: I'm in the Approximations class and I'm not able to fill out the first poll. After clicking the link I got in the email, I clicked on details and saw the first poll. But it is simply an image and I can't fill anything out.
 
 A: The PDF is rendered an in image indeed, but can create a note on top of it:
+
 * To create your own note: Drag your mouse over the part of the PDF you want to comment on. An editor will appear, where you can enter your comment.
+
 * To reply to an existing note: Right-click on the text of that note, and choose "Reply" from the context menu.
 
 ***
