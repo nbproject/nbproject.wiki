@@ -1,4 +1,3 @@
-
 ### Example: Example: Adding thread marks (aka grades). (TODO: Put references to corresponding git check-ins)
 We want to add marks at the thread level in order to let users mark that thread (ex: Reply requested, Star).
 * We start by creating our model in base/models.py (ThreadMark and if we want to keep History, ThreadMarkHistory), and do a db sync.
