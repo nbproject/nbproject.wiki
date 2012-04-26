@@ -10,6 +10,15 @@ NotaBene, or NB for short is an online course materials reader. NB allows studen
 
 http://nb.mit.edu/welcome
 
+## Talk To Us / Contribute
+We communicate using Vanilla Forums. Head over to 
+
+http://nbproject.vanillaforums.com
+
+If you are setting up NB, we suggest you use the [deployers thread](http://nbproject.vanillaforums.com/categories/deployers).
+
+Want to contribute? We'd love your help!
+
 
 ## NB Architecture
 
