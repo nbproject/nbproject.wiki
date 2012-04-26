@@ -58,3 +58,84 @@ On Ubuntu/Debian systems, you can check whether you have these installed by runn
 On Ubuntu/Debian systems, install all prereqs by running: 
 `make install_prereqs`
 
+
+## 3. Obtain Django
+Additionally, NB requires:
+* django (>=2.3)
+### Install Django from official release
+At the time of this writing, Ubuntu and Debian do not have Django 1.3. If your linux variant has a Django 1.3 package, you are welcome to install it through your package manager, otherwise do the following to install the latest official release (derived from https://www.djangoproject.com/download/).
+``` bash
+cd ~
+wget http://www.djangoproject.com/download/1.3.1/tarball --no-check-certificate
+tar xvzf Django-1.3.1.tar.gz
+cd Django-1.3.1
+sudo python setup.py install
+```
+You can check that Django is properly installed by running
+``` bash
+python -c "import django" 
+```
+if you do not receive an error ("Traceback ..."), you are good to go.
+
+## 4. NB Database
+User-readable database schema for NB can be found in conf/nb_skeleton.sql, and a database "dump" that can be used to create an empty NB database is in conf/nb_skeleton.dump . The "dump" assumes the owner of the DB is 'nbadmin', so we must create that user now.
+
+### 4.1 Create NB database and user
+
+On Ubuntu/Debian user postgres has create user, create database privileges. Become the postgres user:
+``` bash
+sudo su postgres
+```
+Create database user nbadmin:
+``` bash
+createuser nbadmin -P #important to setup as superuser since only superusers can create a language (used for plpythonu)
+```
+Create the notabene database
+``` bash
+createdb -U nbadmin -h localhost notabene
+```
+You may also have to allow remote connections add the following line to `/etc/postgresql/8.4/main/pg_hba.conf`
+```
+host notabene nbadmin 127.0.0.1/0 password
+```
+if you make a mistake:
+``` bash
+dropdb  -U nbadmin -h localhost notabene
+createdb -U nbadmin -h localhost notabene
+```
+You probably don't want to stay user postgres; log out:
+``` bash
+exit
+```
+
+### 4.2 Build empty database
+Tell Django to build your database.
+``` bash
+cd $NB_INSTALL_DIR/apps
+python manage.py syncdb
+```
+Note: the syncdb command will not alter existing tables -- existing data should be safe.
+Django will ask you if you would like to create a superuser. Go ahead, create one.
+
+## 5. NB Application Configuration
+Return to the NB installation directory and give NB your database credentials.
+``` bash
+cd $NB_INSTALL_DIR/apps
+cp settings_credentials.py.skel settings_credentials.py
+nano settings_credentials.py
+```
+Configure general NB settings
+``` bash
+cd $NB_INSTALL_DIR/apps
+cp settings.py.skel settings.py
+nano settings.py
+```
+Finally, based on your settings, create media (pdf, png) storage directories:
+``` bash
+sudo make create_dirs
+```
+Compile the javascript
+``` bash
+make api
+make apidev
+```
