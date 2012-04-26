@@ -1,4 +1,4 @@
-[[resources/nb_architecture_half_size.png|border]]
+[[resources/nb_architecture_half_size.png|frame]] [NB Architecture](resources/nb_architecture.pdf)
 
 NB is packaged as a Django project and is designed for use with Postgres and Apache. In a simple single-server setup, Apache handles requests, serving static content directly from disk and sending all other requests to the NB django application over mod_wsgi. Other web servers may be substituted for Apache -- we only provide documentation for Apache installations.
 
@@ -138,4 +138,60 @@ Compile the javascript
 ``` bash
 make api
 make apidev
+```
+
+## 6. Apache and Crontab Configuration
+Now that NB is configured, lets configure your system. Apache and Crontab need to know about NB.
+
+Create apache and cron config file:
+``` bash
+cd $NB_INSTALL_DIR
+make apache_config
+```
+You may need to customize the Apache VirtualHost configuration NB generates. If you do not intend to run other web-services on your server, you may remove the NameVirtualHost line.
+
+TODO: Section about different Apache configurations.
+
+Make Apache aware of NB. For Debian/Ubuntu:
+``` bash
+sudo cp conf/nb_apache /etc/apache2/sites-available
+cd /etc/apache2/sites-enabled
+sudo ln -s ../sites-available/nb_apache .
+```
+TODO: If your server will not run any other web-services, disable the default Apache site. On Ubuntu/Debian
+``` bash
+sudo rm /etc/apache2/sites-enabled/000-default
+```
+Create a cron settings for NB:
+``` bash
+cd $NB_INSTALL_DIR
+make cron_config
+```
+Make will create conf/nb_crontab and print instructions on importing the settings into cron. Do as instructed.
+
+## 7. Start Your Engines
+Restart Apache. On Ubuntu/Debian
+``` bash
+sudo /etc/init.d/apache2 restart
+```
+And point your browser at your server (gently).
+
+
+## TODO: integrate into this guide
+### Test SMTP Settings
+``` bash
+shell> cd NB_DIRECTORY/apps
+shell> python manage.py shell
+python>>> from django.core.mail import EmailMessage
+python>>> email = EmailMessage('Subject', 'Body', to=['favorite_email@email.com'])
+python>>> email.send()
+```
+
+### Tricks
+Debug NB through Django tools. For example, pull data from Django models by running the following
+``` bash
+shell> cd NB_DIRECTORY/apps
+shell> python manage.py shell
+python>>> from base import models as m;
+python>>> print m.User.objects.all()
 ```
