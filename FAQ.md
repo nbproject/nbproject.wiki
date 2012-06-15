@@ -8,7 +8,7 @@
 **Q: I've used NB in the past. How do I create a new class ? A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Create a new class". 
 
 ## Managing Classes and Files. 
-**Q: How do I delete a file from the class list? ** A: Once you're logged in, right-click on that file's name and select "Delete". 
+**Q: How do I delete a file from the class list?** A: Once you're logged in, right-click on that file's name and select "Delete". 
 
 
 # For all users 
