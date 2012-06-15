@@ -30,7 +30,7 @@ If you're using on of these browser and that NB doesn't work, please visit our [
 
 
 
-# More Q&A to add: 
+# [TODO] More Q&A to add: 
 A: The PDF is rendered an in image indeed, but can create a note on top of it:
 
 * To create your own note: Drag your mouse over the part of the PDF you want to comment on. An editor will appear, where you can enter your comment.
