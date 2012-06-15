@@ -1,14 +1,22 @@
-Q: Is there a way to see all of the notes/ questions that I have posted to make sure I am using the program correctly?
+#Intro
+**Q: What is NB ?** A: NB is an **in-place** forum web application: It lets you have discussions on top of documents. 
 
-A: The answer is yes, there's a view that shows you the notes you wrote. See attached screenshot: From your NB homepage, just click on the view that I'm showing you w/ my mouse cursor on the screenshot.
-***
-Q: I'm wondering -- how do I delete a file from the class list? I have uploaded a new version of "course-information.pdf", and I want to get rid of the old version and comments.
+# For instructors
+## Setup
+**Q: I've never used NB before. How do I create a new class ?** A:  It's very simple:  Just fill in [this form](http://nb.mit.edu/newsite). [TODO: put a link to the tutorial]
 
-A:
-***
-Q: If there is a way to set my password, I am unable to find it
+**Q: I've used NB in the past. How do I create a new class ? A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Create a new class". 
 
-A: You need to go into the "Settings" menu. you can ask for a password reminder near the login box, or use a direct URL, which doesn't require you to login.
+## Managing Classes and Files. 
+**Q: How do I delete a file from the class list? ** A: Once you're logged in, right-click on that file's name and select "Delete". 
+
+
+# For Users 
+##Login
+**Q: How do I change my password ?** Once you're logged in, 
+
+If there is a way to reset my password, I am unable to find it
+A: You can ask for a password reminder near the login box, or use a direct URL, which doesn't require you to login.
 
 ***
 Q: Nothing shows up on the main screen and none of the links work
