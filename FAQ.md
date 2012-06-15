@@ -13,10 +13,10 @@
 
 # For all users 
 ##Login
-**Q: How do I change my password ?** Once you're logged in, 
+**Q: How do I change my password ?** Once you're logged in, click on you name on the top-right of the screen, and select the menu "Settings". 
 
-If there is a way to reset my password, I am unable to find it
-A: You can ask for a password reminder near the login box, or use a direct URL, which doesn't require you to login.
+If there is a way to recover my password if I forgot it ? 
+A: You can ask for a password reminder near the login box. 
 
 ##Troubleshooting
 ***
