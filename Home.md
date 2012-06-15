@@ -1,7 +1,7 @@
 Welcome to the nbproject wiki!
 
 ### Useful Wiki pages:
-* [[Product FAQ]] -- NB usage questions, answered
+* [[FAQ]] -- NB usage questions, answered
 * [[Install Guide]]
 * [[Developer's Guide]]
 
