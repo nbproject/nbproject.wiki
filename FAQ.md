@@ -15,8 +15,12 @@
 ##Login
 **Q: How do I change my password ?** Once you're logged in, click on you name on the top-right of the screen, and select the menu "Settings". 
 
-If there is a way to recover my password if I forgot it ? 
+**Q: If there is a way to recover my password if I forgot it ? **
 A: You can ask for a password reminder near the login box. 
+
+##Memberships
+**Q: Can I remove myself from a class ? **
+A: Not currently: see https://github.com/nbproject/nbproject/issues/13
 
 ##Troubleshooting
 ***
