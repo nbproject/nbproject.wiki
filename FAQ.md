@@ -27,7 +27,7 @@ A: You can ask for a password reminder near the login box.
 
 ##Memberships
 **Q: Can I remove myself from a class ? **
-A: Not currently: see https://github.com/nbproject/nbproject/issues/13
+A: Not currently: see https://github.com/nbproject/nbproject/issues/13 If you need to be removed from a class in the meantime, please contact us directly using the email that's registered in NB and telling is the class you need to be removed from. 
 
 ##Troubleshooting
 ***
