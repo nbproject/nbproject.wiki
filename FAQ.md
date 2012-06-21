@@ -26,6 +26,12 @@ A: Once you're logged in, click on you name on the top-right of the screen, and 
 A: You can ask for a password reminder near the login box. 
 
 ##Memberships
+**Q: How do I get access to contents from a class on NB ?**
+It depends on that class settings: 
+* If the class is "by invitation only", you need to contact to the class administrator (i.e. the instructor or the TA in most cases) and ask them for an invitation.
+* If the class provides a "subscribe link", you just need to enter that "subscribe link" on your browser and confirm that you want to be part of that class on NB. 
+* If the class material is viewable by the whole world you don't even need an account on NB: You just need to visit the URL of any of that class (it looks like http://<SERVER_NAME>/f/<A_NUBMER>, for example http://ocw.csail.mit.edu/f/1)
+
 **Q: Can I remove myself from a class ? **
 A: Not currently: see https://github.com/nbproject/nbproject/issues/13 If you need to be removed from a class in the meantime, please contact us directly using the email that's registered in NB and telling is the class you need to be removed from. 
 
