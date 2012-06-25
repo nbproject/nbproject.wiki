@@ -1,32 +1,42 @@
+
 #Intro
 **Q: What is NB ?** 
+
 A: NB is an **in-place** forum web application: It lets you have discussions on top of documents. 
 
 # For instructors
 ## Setup
 **Q: I've never used NB before. How do I create a new class ?** 
+
 A:  It's very simple:  Just fill in [this form](http://nb.mit.edu/newsite). [TODO: put a link to the tutorial]
 
 **Q: I've used NB in the past. How do I create a new class ?**
+
 A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Create a new class". 
 
 ## Managing Classes and Files. 
 **Q: How do I delete a file from the class list?** 
+
 A: Once you're logged in, right-click on that file's name and select "Delete". 
 
 **Q Can I remove comments from a file if they're not mine**
+
 A: Not currently: see https://github.com/nbproject/nbproject/issues/8
 
 # For all users 
 ##Login
 **Q: How do I change my password ?** 
+
 A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Settings". 
 
 **Q: If there is a way to recover my password if I forgot it ? **
+
 A: You can ask for a password reminder near the login box. 
 
 ##Memberships
 **Q: How do I get access to contents from a class on NB ?**
+
+A:
 It depends on that class settings: 
 * If the class is "by invitation only", you need to contact to the class administrator (i.e. the instructor or the TA in most cases) and ask them for an invitation.
 * If the class provides a "subscribe link", you just need to enter that "subscribe link" on your browser and confirm that you want to be part of that class on NB. 
@@ -36,15 +46,16 @@ It depends on that class settings:
 A: Not currently: see https://github.com/nbproject/nbproject/issues/13 If you need to be removed from a class in the meantime, please contact us directly using the email that's registered in NB and telling is the class you need to be removed from. 
 
 ##Troubleshooting
-***
-Q: How can I get help with a NB-related question ? 
+**Q: How can I get help with a NB-related question ? **
+
 A: 
 * First check if your question is on this FAQ. 
 * Not there ? Visit our [forum](http://nbproject.vanillaforums.com/categories/users) 
 * As a last resort, you can contact us by [filling this form] (https://spreadsheets.google.com/viewform?hl=en&formkey=dGJTeEMxdi1oMkpTVENQakNfOGIzSUE6MA). We don't have the infrastructure to have a support team, so please be patient. 
 
 
-Q: Nothing shows up on the main screen and none of the links work
+**Q: Nothing shows up on the main screen and none of the links work**
+
 A: Are you a compatible browser ? Currently NB works with the following browsers: 
 * Firefox
 * Safari
@@ -53,8 +64,9 @@ A: Are you a compatible browser ? Currently NB works with the following browsers
 If you're using on of these browser and that NB doesn't work, please visit our [forum](http://nbproject.vanillaforums.com/categories/users)
 
 # For Researchers. 
-Q: Can I use NB to for my research in online education tools ? 
-Of course ! NB was initially developed for research purposes, and was made open-source under a MIT licence so that it can be used and modified in order not to have to reinvent the wheel if you need to deploy an annotation tool. A paper about how students and faculty used NB has been published to CHI 2012: [http://dl.acm.org/citation.cfm?doid=2207676.2208326](http://dl.acm.org/citation.cfm?doid=2207676.2208326)
+**Q: Can I use NB to for my research in online education tools ? **
+
+A: Of course ! NB was initially developed for research purposes, and was made open-source under a MIT licence so that it can be used and modified in order not to have to reinvent the wheel if you need to deploy an annotation tool. A paper about how students and faculty used NB has been published to CHI 2012: <http://dl.acm.org/citation.cfm?doid=2207676.2208326>
 Authors' copy is available at [http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf](
 http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf) 
 
