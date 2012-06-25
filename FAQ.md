@@ -52,7 +52,10 @@ A: Are you a compatible browser ? Currently NB works with the following browsers
 * Internet Explorer 9 or more recent. 
 If you're using on of these browser and that NB doesn't work, please visit our [forum](http://nbproject.vanillaforums.com/categories/users)
 
-
+# Annotation research. 
+NB was initially developed for research purposes. A paper about how students and faculty used NB has been published to CHI 2012: [http://dl.acm.org/citation.cfm?doid=2207676.2208326](http://dl.acm.org/citation.cfm?doid=2207676.2208326)
+Authors' copy is available at [http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf](
+http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf) 
 
 # [TODO] More Q&A to add: 
 A: The PDF is rendered an in image indeed, but can create a note on top of it:
