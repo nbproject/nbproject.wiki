@@ -1,4 +1,3 @@
-
 #Intro
 **Q: What is NB ?** 
 
@@ -13,6 +12,15 @@ A:  It's very simple:  Just fill in [this form](http://nb.mit.edu/newsite). [TOD
 **Q: I've used NB in the past. How do I create a new class ?**
 
 A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Create a new class". 
+
+**Q: Is NB free to use on http://nb.mit.edu for educational purposes ? Are there some terms of service ? **
+
+A: Absolutely: you are welcome to use our server at http://nb.mit.edu to create an account for your class, upload PDFs, and invite students and colleagues. However, please be aware that NB is a research project, so it's offered "AS-IS": We do not provide any guarantee about the NB service. This includes but is not limited to:
+- the availability of the service
+- confidentiality of the information you've entered on NB
+- any data loss or alteration
+- any consequence due to a misuse of the service by malicious users. 
+We may also contact you or you user to ask them to occasionally participate in a research questionnaire. 
 
 ## Managing Classes and Files. 
 **Q: How do I delete a file from the class list?** 
