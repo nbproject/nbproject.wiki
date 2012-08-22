@@ -6,8 +6,8 @@ Welcome to the nbproject wiki!
 * [[Developer's Guide]]
 * [[Credits]]
 
-## About NotaBene
-NotaBene, or NB for short is an online course materials reader. NB allows students get their questions answered right in the context of the text. Our splash page explains everything in full (and in video). Check it out:
+## About NB
+NB is an online social course materials reader: It allows students to get their questions answered right in the context of their course material. Our splash page explains everything in full (and in video). Check it out:
 
 http://nb.mit.edu/welcome
 
