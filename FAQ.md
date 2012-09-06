@@ -37,6 +37,10 @@ A: Not currently: see https://github.com/nbproject/nbproject/issues/8
 
 A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Settings". 
 
+**Q: I'm logged as 'Sandbox User' ? Is that normal ?**
+
+A: 'Sandbox User' is a special user used to let people get a quick look at what an annotated PDF looks like in NB. Bu tin order to really use NB, you need to be logged in as yourself. So logout by chooing "Log out" from the top right menu, or visiting the /logout URL (e.g. http://nb.mit.edu/logout if you're using the nb.mit.edu server for instance), and re-login as yourself. 
+
 **Q: If there is a way to recover my password if I forgot it ? **
 
 A: You can ask for a password reminder near the login box. 
