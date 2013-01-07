@@ -90,6 +90,10 @@ A: Are you a compatible browser ? Currently NB works with the following browsers
 If you're using on of these browser and that NB doesn't work, please visit our [forum](http://nbproject.vanillaforums.com/categories/users)
 
 ##Miscellaneous
+**Q: Is a tutorial available?**
+
+A: Yes, please watch the following video: https://vimeo.com/56376563.
+
 **Q: Is there any way to merge accounts in NB?**
 
 A: There’s currently no way to merge accounts, but a request has been added to our github site
