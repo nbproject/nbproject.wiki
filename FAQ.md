@@ -93,6 +93,10 @@ A: Of course ! NB was initially developed for research purposes, and was made op
 Authors' copy is available at [http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf](
 http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf) 
 
+**Q: Is it possible to download the annotated PDFs? **
+
+A: It's possible to download the annotated PDF if you have admin rights to the NB class that contains that PDF. 
+
 # [TODO] More Q&A to add: 
 A: The PDF is rendered an in image indeed, but can create a note on top of it:
 
