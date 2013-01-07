@@ -10,13 +10,14 @@ A: NB is an **in-place** forum web application: It lets you have discussions on 
 A:  It's very simple:  Just fill in [this form](http://nb.mit.edu/newsite). [TODO: put a link to the tutorial]
 
 For more detail, please watch the following:
-https://vimeo.com/56370933
-<embed src="http://vimeo.com/moogaloop.swf?clip_id=56370933&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="400" height="300"></embed>
-<embed src="http://vimeo.com/moogaloop.swf?clip_id=7370219&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="400" height="300"></embed>
+https://vimeo.com/56370919
 
 **Q: I've used NB in the past. How do I create a new class ?**
 
 A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Create a new class". 
+
+For more detail, please watch the following: 
+https://vimeo.com/56370933
 
 **Q: Is NB free to use on http://nb.mit.edu for educational purposes ? Are there some terms of service ? **
 
@@ -42,6 +43,8 @@ A: Not currently: see https://github.com/nbproject/nbproject/issues/8
 
 A: Once you're logged in, click on you name on the top-right of the screen, and select the menu "Settings". 
 
+For more detail, please watch the following: https://vimeo.com/56057334
+
 **Q: I'm logged as 'Sandbox User' ? Is that normal ?**
 
 A: 'Sandbox User' is a special user used to let people get a quick look at what an annotated PDF looks like in NB. Bu tin order to really use NB, you need to be logged in as yourself. So logout by chooing "Log out" from the top right menu, or visiting the /logout URL (e.g. http://nb.mit.edu/logout if you're using the nb.mit.edu server for instance), and re-login as yourself. 
@@ -58,6 +61,9 @@ It depends on that class settings:
 * If the class is "by invitation only", you need to contact to the class administrator (i.e. the instructor or the TA in most cases) and ask them for an invitation.
 * If the class provides a "subscribe link", you just need to enter that "subscribe link" on your browser and confirm that you want to be part of that class on NB. 
 * If the class material is viewable by the whole world you don't even need an account on NB: You just need to visit the URL of any of that class (it looks like http://[SERVER_NAME]/f/[SOME_NUMBER], for example http://ocw.csail.mit.edu/f/1)
+
+For more detail, please watch the following: 
+https://vimeo.com/56370907
 
 **Q: Can I remove myself from a class ? **
 A: Not currently: see https://github.com/nbproject/nbproject/issues/13 If you need to be removed from a class in the meantime, please contact us directly using the email that's registered in NB and telling is the class you need to be removed from. 
