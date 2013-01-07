@@ -53,11 +53,6 @@ A: 'Sandbox User' is a special user used to let people get a quick look at what 
 
 A: You can ask for a password reminder near the login box. 
 
-**Q: Is there any way to merge accounts in NB? **
-
-A: There’s currently no way to merge accounts, but a request has been added to our github site
-https://github.com/nbproject/nbproject/issues/62 so that this feature can be added in the future. In the meantime, select the account you would like to use to host or access all your NB sites. Send this account an invitation (or ask the instructor to do so) for all classes it does not currently have access to.
-
 ##Memberships
 **Q: How do I get access to contents from a class on NB ?**
 
@@ -90,6 +85,16 @@ A: Are you a compatible browser ? Currently NB works with the following browsers
 * Chrome
 * Internet Explorer 9 or more recent. 
 If you're using on of these browser and that NB doesn't work, please visit our [forum](http://nbproject.vanillaforums.com/categories/users)
+
+##Miscellaneous
+**Q: Is there any way to merge accounts in NB? **
+
+A: There’s currently no way to merge accounts, but a request has been added to our github site
+https://github.com/nbproject/nbproject/issues/62 so that this feature can be added in the future. In the meantime, select the account you would like to use to host or access all your NB sites. Send this account an invitation (or ask the instructor to do so) for all classes it does not currently have access to.
+
+**Q: Is there any way to delete an NB account? **
+
+A: A request for this feature has been added to our github: https://github.com/nbproject/nbproject/issues/12 and will hopefully be available soon.
 
 # For Researchers. 
 **Q: Can I use NB to for my research in online education tools ? **
