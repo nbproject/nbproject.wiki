@@ -19,7 +19,7 @@ A: Once you're logged in, click on you name on the top-right of the screen, and 
 For more detail, please watch the following: 
 https://vimeo.com/56370933
 
-**Q: Is NB free to use on http://nb.mit.edu for educational purposes ? Are there some terms of service ? **
+**Q: Is NB free to use on http://nb.mit.edu for educational purposes ? Are there some terms of service ?**
 
 A: Absolutely: you are welcome to use our server at http://nb.mit.edu to create an account for your class, upload PDFs, and invite students and colleagues. However, please be aware that NB is a research project, so it's offered "AS-IS": We do not provide any guarantee about the NB service. This includes but is not limited to:
 - the availability of the service
