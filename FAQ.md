@@ -53,6 +53,11 @@ A: 'Sandbox User' is a special user used to let people get a quick look at what 
 
 A: You can ask for a password reminder near the login box. 
 
+**Q: Is there any way to merge accounts in NB? **
+
+A: There’s currently no way to merge accounts, but a request has been added to our github site
+https://github.com/nbproject/nbproject/issues/62 so that this feature can be added in the future. In the meantime, select the account you would like to use to host or access all your NB sites. Send this account an invitation (or ask the instructor to do so) for all classes it does not currently have access to.
+
 ##Memberships
 **Q: How do I get access to contents from a class on NB ?**
 
