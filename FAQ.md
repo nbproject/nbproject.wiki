@@ -65,7 +65,7 @@ It depends on that class settings:
 For more detail, please watch the following: 
 https://vimeo.com/56370907
 
-**Q: Can I remove myself from a class ? **
+**Q: Can I remove myself from a class ?**
 
 A: Not currently: see https://github.com/nbproject/nbproject/issues/13 If you need to be removed from a class in the meantime, please contact us directly using the email that's registered in NB and telling is the class you need to be removed from. 
 
