@@ -9,10 +9,10 @@ A: NB is an **in-place** forum web application: It lets you have discussions on 
 
 A:  It's very simple:  Just fill in [this form](http://nb.mit.edu/newsite). 
 
-For a more complete tutorial, watch the following video: https://vimeo.com/56377238.
-
-For more detail, please watch the following:
+For more detail on creating a class page, please watch the following:
 https://vimeo.com/56370919
+
+For a more complete tutorial, please watch the following video: https://vimeo.com/56377238.
 
 **Q: I've used NB in the past. How do I create a new class ?**
 
