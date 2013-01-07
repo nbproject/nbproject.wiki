@@ -49,7 +49,7 @@ For more detail, please watch the following: https://vimeo.com/56057334
 
 A: 'Sandbox User' is a special user used to let people get a quick look at what an annotated PDF looks like in NB. Bu tin order to really use NB, you need to be logged in as yourself. So logout by chooing "Log out" from the top right menu, or visiting the /logout URL (e.g. http://nb.mit.edu/logout if you're using the nb.mit.edu server for instance), and re-login as yourself. 
 
-**Q: If there is a way to recover my password if I forgot it ? **
+**Q: If there is a way to recover my password if I forgot it ?**
 
 A: You can ask for a password reminder near the login box. 
 
@@ -70,7 +70,7 @@ https://vimeo.com/56370907
 A: Not currently: see https://github.com/nbproject/nbproject/issues/13 If you need to be removed from a class in the meantime, please contact us directly using the email that's registered in NB and telling is the class you need to be removed from. 
 
 ##Troubleshooting
-**Q: How can I get help with a NB-related question ? **
+**Q: How can I get help with a NB-related question ?**
 
 A: 
 * First check if your question is on this FAQ. 
@@ -88,23 +88,23 @@ A: Are you a compatible browser ? Currently NB works with the following browsers
 If you're using on of these browser and that NB doesn't work, please visit our [forum](http://nbproject.vanillaforums.com/categories/users)
 
 ##Miscellaneous
-**Q: Is there any way to merge accounts in NB? **
+**Q: Is there any way to merge accounts in NB?**
 
 A: There’s currently no way to merge accounts, but a request has been added to our github site
 https://github.com/nbproject/nbproject/issues/62 so that this feature can be added in the future. In the meantime, select the account you would like to use to host or access all your NB sites. Send this account an invitation (or ask the instructor to do so) for all classes it does not currently have access to.
 
-**Q: Is there any way to delete an NB account? **
+**Q: Is there any way to delete an NB account?**
 
 A: A request for this feature has been added to our github: https://github.com/nbproject/nbproject/issues/12 and will hopefully be available soon.
 
 # For Researchers. 
-**Q: Can I use NB to for my research in online education tools ? **
+**Q: Can I use NB to for my research in online education tools ?**
 
 A: Of course ! NB was initially developed for research purposes, and was made open-source under a MIT licence so that it can be used and modified in order not to have to reinvent the wheel if you need to deploy an annotation tool. A paper about how students and faculty used NB has been published to CHI 2012: <http://dl.acm.org/citation.cfm?doid=2207676.2208326>
 Authors' copy is available at [http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf](
 http://groups.csail.mit.edu/haystack/documents/papers/2012/nb_chi2012.pdf) 
 
-**Q: Is it possible to download the annotated PDFs? **
+**Q: Is it possible to download the annotated PDFs?**
 
 A: It's possible to download the annotated PDF if you have admin rights to the NB class that contains that PDF. 
 
