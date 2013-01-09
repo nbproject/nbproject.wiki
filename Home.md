@@ -5,6 +5,7 @@ Welcome to the nbproject wiki!
 * [[Install Guide]]
 * [[Developer's Guide]]
 * [[Credits]]
+* [[FAQ To Do]]
 
 ## About NB
 NB is an online social course materials reader: It allows students to get their questions answered right in the context of their course material. Our splash page explains everything in full (and in video). Check it out:
