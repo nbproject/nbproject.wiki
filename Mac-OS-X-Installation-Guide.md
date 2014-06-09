@@ -1,4 +1,4 @@
-# NB Mac OS X Installation Guide
+# Mac OS X Installation Guide
 
 ### 1. Install Python 2.7.5 
 (http://www.python.org/download/releases/2.7.5/)
