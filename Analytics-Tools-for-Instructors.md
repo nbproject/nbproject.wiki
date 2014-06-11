@@ -1,5 +1,7 @@
 # Analytics Tools for Instructors
 
+NB Analytics Tools allow instructors to visualize discussion activity for a particular document. Metrics are aggregated by page and displayed in an interactive chart and page heat map. This page explains how to use these tools.
+
 ## Access
 To access the tools, view the list of files for a given class or folder in your dashboard. Under the "Actions" menu, click "Analytics."
 
@@ -17,12 +19,16 @@ The following metrics are available:
 * **Total Time (min)** - The total time in minutes that users in the class have spent on the page. This does not include “idle” time in which no interactions with the page, including scrolling, occurred for two minutes or longer. We assume that in these cases, the user engaged in significant multitasking, the screen was abandoned, or an error in logging occurred.
 * **Average Time (min)** - The average time in minutes that any user who has viewed that page has spent viewing the page. Again, this does not include “idle” sessions of two minutes or longer.
 
-### Visibility
+### Comparing metrics
 
 By default, threads, comments, replies requested, and participants are visible in the chart. 
 
 To toggle on or off a metric in the chart, click its label in the legend:  
 ![](https://i.cloudup.com/R6xCUOKIKt.png)
+
+### Viewing enlarged pages
+
+To view an enlarged image of a page and its annotated locations, hover over the page number on the x-axis labels.
 
 ## Page Heat Map View
 
@@ -30,7 +36,7 @@ The Page Heat Map View provides at-a-glance information on where discussion is c
 
 ### Metrics
 
-Under each page thumbnail, the same metrics are displayed as in the chart view, with the exception of the two time metrics.
+Under each page thumbnail, the same metrics are displayed as in the chart view, except the two time metrics.
 
 ### Filtering pages
 
@@ -46,6 +52,10 @@ By default, the page thumbnails are ordered by page number. To change the orderi
 
 ![](https://i.cloudup.com/2kUkeda_aA.png)
 
-### Enlarging pages
+### Viewing enlarged pages
+
+To view an enlarged image of the page and its annotated locations, hover over the page thumbnail.
 
 ### Viewing context in NB
+
+To view a page with its full discussion threads in NB, click the page number below the thumbnail.
