@@ -1,7 +1,5 @@
 # Analytics Tools for Instructors
 
-[[Access|## Access]]
-
 ## Access
 To access the tools, view the list of files for a given class or folder in your dashboard. Under the "Actions" menu, click "Analytics."
 
@@ -28,9 +26,13 @@ To toggle on or off a metric in the chart, click its label in the legend:
 
 ## Page Heat Map View
 
-The Page Heat Map View provides at-a-glance information on where discussion is concentrated.
+The Page Heat Map View provides at-a-glance information on where discussion is concentrated. Annotated regions are highlighted in yellow and outlined in black. The more opaque the yellow, the more comments there are in a particular thread.  
 
-### Filtering
+### Metrics
+
+Under each page thumbnail, the same metrics are displayed as in the chart view, with the exception of the two time metrics.
+
+### Filtering pages
 
 By default, all pages are shown. To display only pages with comments, next to "Show:", select "Pages with comments" in the dropdown menu:
 
@@ -38,8 +40,12 @@ By default, all pages are shown. To display only pages with comments, next to "S
 
 Similarly, to display only pages with replies requested, select "Pages with replies requested" in the same menu.
 
-### Sorting
+### Sorting pages
 
-### Enlarging
+By default, the page thumbnails are ordered by page number. To change the ordering, select a metric in the dropdown next to "Sort by:"
+
+![](https://i.cloudup.com/2kUkeda_aA.png)
+
+### Enlarging pages
 
 ### Viewing context in NB
