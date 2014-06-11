@@ -1,5 +1,3 @@
-# Analytics Tools for Instructors
-
 NB Analytics Tools allow instructors to visualize discussion activity for a particular document. Metrics are aggregated by page and displayed in an interactive chart and page heat map. This page explains how to use these tools.
 
 ## Access
