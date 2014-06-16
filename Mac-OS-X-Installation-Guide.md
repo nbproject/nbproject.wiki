@@ -1,5 +1,3 @@
-# Mac OS X Installation Guide
-
 ### 1. Install Python 2.7.5 
 (http://www.python.org/download/releases/2.7.5/)
 (2.7.2 causes issues with Django 1.5.1)
