@@ -1,3 +1,8 @@
+## Table of Contents
+* [Codebase](https://github.com/nbproject/nbproject/wiki/Analytics-Tools-for-Developers#codebase)
+* [Logging](https://github.com/nbproject/nbproject/wiki/Analytics-Tools-for-Developers#logging)
+* [Future Work](https://github.com/nbproject/nbproject/wiki/Analytics-Tools-for-Developers#future-work)
+
 # Codebase
 
 NB Analytics rests upon the existing NB codebase and infrastructure. This section outlines where the code for NB Analytics lies.
