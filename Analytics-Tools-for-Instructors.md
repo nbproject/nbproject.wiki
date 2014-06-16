@@ -1,4 +1,4 @@
-NB Analytics Tools allow instructors to visualize discussion activity for a particular document. Metrics are aggregated by page and displayed in an interactive chart and page heat map. This page explains how to use these tools.
+NB Analytics Tools allow instructors to visualize discussion activity for a particular document. Metrics are aggregated by page and displayed in an interactive chart and page heat map. This page explains how to use these tools. For information on development, see [Analytics Tools for Developers](https://github.com/nbproject/nbproject/wiki/Analytics-Tools-for-Developers#features).
 
 ## Access
 To access the tools, view the list of files for a given class or folder in your dashboard. Under the "Actions" menu, click "Analytics."
