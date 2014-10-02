@@ -47,7 +47,9 @@ If successful, enter the following to create a local NB database:
 `sudo easy_install pip`  
 `sudo pip install numpy`  
 `sudo pip install pypdf2`  
+
 Change all instances of "pypdf" to "PyPDF2" in /apps/upload/views.py. Once you're done setting everything up and you try to upload a pdf file, you might get a Permission Denied error. Run "chmod ugo+rwx /var/local/nb/pdf/repository" and "chmod ugo+rwx /var/local/nb/pdf/cache2"
+
 `sudo pip install psycopg2`  
 `sudo pip install xlwt`  
 `sudo pip install python-openid`  
