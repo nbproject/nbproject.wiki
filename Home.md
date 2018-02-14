@@ -15,7 +15,7 @@ http://nb.mit.edu/welcome
 ## Talk To Us / Contribute
 We communicate using Google Groups; head over to
 
-    https://groups.google.com/forum/#!forum/nbusers
+https://groups.google.com/forum/#!forum/nbusers
 
 Want to contribute? We'd love your help!
 
