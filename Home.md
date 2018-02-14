@@ -13,11 +13,9 @@ NB is an online social course materials reader: It allows students to get their 
 http://nb.mit.edu/welcome
 
 ## Talk To Us / Contribute
-We communicate using Vanilla Forums. Head over to 
+We communicate using Google Groups; head over to
 
-http://nbproject.vanillaforums.com
-
-If you are setting up NB, we suggest you use the [deployers thread](http://nbproject.vanillaforums.com/categories/deployers).
+    https://groups.google.com/forum/#!forum/nbusers
 
 Want to contribute? We'd love your help!
 
